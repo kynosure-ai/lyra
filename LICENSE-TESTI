@@ -1,0 +1,23 @@
+Licenza dei testi e dei dati di Lyra
+Copyright (c) 2026 Kynosure
+
+Questi contenuti sono concessi con licenza Creative Commons Attribuzione 4.0
+Internazionale (CC BY 4.0):
+
+  - i dati e i testi in dati/kb.json della skill lyra-ai-act, anche quando li
+    stampa lo script;
+  - SKILL.md e README.md.
+
+Testo legale ufficiale della licenza:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribuzione da usare: "Kynosure, https://kynosure.ai". Se modifichi i
+contenuti, dillo.
+
+Il codice (scripts/lyra.mjs) ha la licenza MIT, nel file LICENSE.
+
+Cosa questa licenza non copre:
+
+  - i testi giuridici ufficiali dell'Unione europea e dell'Italia, citati o
+    collegati, che non sono di Kynosure e seguono le loro condizioni;
+  - i marchi Kynosure e Lyra, che non sono concessi in licenza.

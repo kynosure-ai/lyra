@@ -1,0 +1,17 @@
+{
+  "name": "kynosure",
+  "description": "Le skill di Kynosure.",
+  "owner": {
+    "name": "Kynosure",
+    "email": "info@kynosure.ai"
+  },
+  "plugins": [
+    {
+      "name": "lyra-ai-act",
+      "source": "./",
+      "description": "Lyra: AI Act, cosa ti tocca, da quando.",
+      "version": "1.0.2",
+      "license": "MIT AND CC-BY-4.0"
+    }
+  ]
+}
