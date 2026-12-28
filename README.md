@@ -10,7 +10,7 @@ Lyra è una skill gratuita per Claude, in italiano. Ti dice che cosa ti chiede i
 - **Spiega gli articoli** con testi riletti da una persona, ciascuno con la sua fonte.
 - **Dice quando non sa.** Quello che non viene dalla nostra base di conoscenza è indicato come non verificato.
 
-Il risultato lo calcola uno script con regole scritte: a risposte uguali corrisponde un risultato uguale. Claude fa le domande e spiega.
+I risultati sono già calcolati, con regole scritte, e raccolti in pagine di testo: a risposte uguali corrisponde la stessa pagina. Claude fa le domande, apre la pagina giusta e spiega. Nel pacchetto non c'è nessun programma.
 
 ## Installazione
 
@@ -40,7 +40,7 @@ Se l'hai già installata da kynosure.ai non serve cambiare: si aggiorna da lì.
 
 ## I tuoi dati
 
-Lo script lavora dove gira Claude, non usa la rete e non salva niente. Kynosure non riceve le tue domande né le tue risposte. La conversazione resta soggetta alle condizioni del tuo servizio Claude. Non servono dati personali né informazioni riservate: basta una descrizione generale del sistema.
+Lyra è fatta solo di testi: non usa la rete e non salva niente. Kynosure non riceve le tue domande né le tue risposte. La conversazione resta soggetta alle condizioni del tuo servizio Claude. Non servono dati personali né informazioni riservate: basta una descrizione generale del sistema.
 
 ## Limiti
 
@@ -48,9 +48,9 @@ Lo script lavora dove gira Claude, non usa la rete e non salva niente. Kynosure 
 - Copre solo l'AI Act e le norme italiane sulle sue sanzioni. Le sanzioni per i fornitori di modelli per finalità generali non ci sono ancora. Non copre NIS2, DORA, GDPR, CRA o norme ISO.
 - Le norme cambiano. Ogni copia porta la data dei suoi dati e dopo 90 giorni ti avvisa di cercare la versione nuova su [kynosure.ai/lyra](https://kynosure.ai/lyra/).
 
-## Licenze
+## Licenza
 
-Il codice è MIT ([LICENSE](LICENSE)). I testi e i dati sono CC BY 4.0 ([LICENSE-TESTI](LICENSE-TESTI)): puoi riusarli, anche in azienda, citando «Kynosure, https://kynosure.ai». I marchi non sono compresi.
+I testi e i dati sono CC BY 4.0 ([LICENSE](LICENSE)): puoi riusarli, anche in azienda, citando «Kynosure, https://kynosure.ai». I marchi non sono compresi.
 
 ## Contatti
 
