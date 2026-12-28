@@ -1,13 +1,24 @@
 {
   "name": "lyra-ai-act",
+  "displayName": "Lyra AI Act",
   "description": "Lyra: AI Act, cosa ti tocca, da quando. Classificazione a domande e obblighi per articolo, dalla base di Kynosure.",
   "author": {
     "name": "Kynosure",
     "email": "info@kynosure.ai"
   },
+  "homepage": "https://kynosure.ai/lyra/",
+  "repository": "https://github.com/kynosure-ai/lyra",
+  "keywords": [
+    "ai-act",
+    "compliance",
+    "legal",
+    "italiano",
+    "eu-regulation"
+  ],
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://kynosure.ai/lyra/",
   "documentationUrl": "https://kynosure.ai/lyra/",
   "privacyPolicyUrl": "https://kynosure.ai/privacy/",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT AND CC-BY-4.0"
 }

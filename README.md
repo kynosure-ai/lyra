@@ -24,9 +24,11 @@ Il risultato lo calcola uno script con regole scritte: a risposte uguali corrisp
 ### Claude Code
 
 ```bash
-claude plugin marketplace add https://kynosure.ai/lyra/marketplace.json
+claude plugin marketplace add kynosure-ai/lyra
 claude plugin install lyra-ai-act@kynosure
 ```
+
+Se l'hai già installata da kynosure.ai non serve cambiare: si aggiorna da lì.
 
 ## Esempi
 

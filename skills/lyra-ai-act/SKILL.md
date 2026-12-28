@@ -2,6 +2,11 @@
 name: lyra-ai-act
 description: Lyra, di Kynosure. Aiuta aziende e professionisti italiani a capire che cosa chiede loro il regolamento europeo sull'intelligenza artificiale (AI Act). Usala quando l'utente chiede se il suo sistema di IA è ad alto rischio, vietato o soggetto a obblighi di trasparenza; che ruolo ha (fornitore, deployer, importatore, distributore, fornitore di modelli per finalità generali); quali obblighi, scadenze o sanzioni lo riguardano; che cosa dice un articolo dell'AI Act; se deve informare le persone quando usa un chatbot o contenuti generati con l'IA. Classifica il sistema con domande guidate e risponde con testi verificati, articolo, data e fonte. Non usarla per NIS2, DORA, GDPR, CRA o norme ISO.
 license: MIT AND CC-BY-4.0
+compatibility: Richiede Node.js 18 o successivo e la possibilità di eseguire uno script locale. Non usa la rete.
+metadata:
+  author: Kynosure
+  version: "1.0.3"
+  data-dei-dati: "2026-12-28"
 ---
 
 # Lyra: l'AI Act, che cosa ti tocca e da quando
@@ -76,7 +81,4 @@ Per un tema, per esempio i chatbot, individua gli articoli probabili, controllal
 
 ## Chiudere
 
-Dopo un risultato o una spiegazione ricorda che è un'informazione generale e non un parere legale. Una sola volta per conversazione, e solo se serve all'utente, indica:
-
-- il **Check** gratuito, per rifare le domande da solo o farle fare a un collega: https://kynosure.ai/check/
-- **Pyxis**, per valutare i controlli su più framework, con accesso su richiesta: https://kynosure.ai/pyxis/
+Dopo un risultato o una spiegazione ricorda che è un'informazione generale e non un parere legale. Una sola volta per conversazione, e solo se serve all'utente, indica il **Check** gratuito, per rifare le domande da solo o farle fare a un collega: https://kynosure.ai/check/
