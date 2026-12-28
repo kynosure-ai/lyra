@@ -12,23 +12,9 @@ Lyra è una skill gratuita per Claude, in italiano. Ti dice che cosa ti chiede i
 
 I risultati sono già calcolati, con regole scritte, e raccolti in pagine di testo: a risposte uguali corrisponde la stessa pagina. Claude fa le domande, apre la pagina giusta e spiega. Nel pacchetto non c'è nessun programma.
 
-## Installazione
+## Come averla
 
-### Claude nel browser o nell'app
-
-1. Scarica [`lyra-ai-act.zip`](https://kynosure.ai/lyra/lyra-ai-act.zip). Non serve aprirlo.
-2. Nelle impostazioni di Claude, controlla che l'esecuzione di codice sia attiva.
-3. Apri **Plugin** nella barra laterale, oppure **Personalizza** e poi **Skill**.
-4. Premi il pulsante per aggiungere, scegli di caricare una skill (**Upload skill**) e seleziona il file. Se vedi solo **Upload plugin**, usa quella voce.
-
-### Claude Code
-
-```bash
-claude plugin marketplace add kynosure-ai/lyra
-claude plugin install lyra-ai-act@kynosure
-```
-
-Se l'hai già installata da kynosure.ai non serve cambiare: si aggiorna da lì.
+La trovi su [kynosure.ai/lyra](https://kynosure.ai/lyra/), con le indicazioni per usarla in Claude. È gratuita e non serve un account Kynosure.
 
 ## Esempi
 
@@ -54,4 +40,4 @@ I testi e i dati sono CC BY 4.0 ([LICENSE](LICENSE)): puoi riusarli, anche in az
 
 ## Contatti
 
-Le versioni nuove di Lyra si scaricano da [kynosure.ai/lyra](https://kynosure.ai/lyra/). Per errori, domande o suggerimenti: [info@kynosure.ai](mailto:info@kynosure.ai).
+Le versioni nuove di Lyra sono su [kynosure.ai/lyra](https://kynosure.ai/lyra/). Per errori, domande o suggerimenti: [info@kynosure.ai](mailto:info@kynosure.ai).
