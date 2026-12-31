@@ -58,5 +58,5 @@ Fonti di queste regole: regole/fonti.md
 4. Esenzione: uso dell’allegato III non considerato ad alto rischio — Art. 6, par. 3 — Si applica dal 2 dicembre 2027
 5. Documentare e registrare la valutazione di non alto rischio — Art. 6, par. 4 — Si applica dal 2 dicembre 2027
 
-Dati esportati il 28 dicembre 2026.
-Validità: se oggi è dopo il 28 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

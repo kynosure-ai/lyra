@@ -82,5 +82,5 @@ Fonti di queste regole: regole/fonti.md
 22. Monitoraggio dopo l’immissione sul mercato — Art. 72 — Si applica dal 2 agosto 2028
 23. Segnalazione degli incidenti gravi — Art. 73 — Si applica dal 2 agosto 2028
 
-Dati esportati il 28 dicembre 2026.
-Validità: se oggi è dopo il 28 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

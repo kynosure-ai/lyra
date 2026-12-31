@@ -5,8 +5,8 @@ license: CC-BY-4.0
 compatibility: Solo testi, nessun programma. Basta poter leggere i file della skill. Non usa la rete.
 metadata:
   author: Kynosure
-  version: "1.1.1"
-  data-dei-dati: "2026-12-28"
+  version: "1.1.2"
+  data-dei-dati: "2026-12-31"
 ---
 
 # Lyra: l'AI Act, che cosa ti tocca e da quando

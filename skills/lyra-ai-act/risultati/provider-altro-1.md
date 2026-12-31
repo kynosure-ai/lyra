@@ -55,5 +55,5 @@ Fonti di queste regole: regole/fonti.md
 2. Informare le persone che interagiscono con un sistema di IA — Art. 50, par. 1 e 5 — Si applica dal 2 agosto 2026
 3. Marcare i contenuti sintetici come generati o manipolati artificialmente — Art. 50, par. 2 — Si applica dal 2 agosto 2026
 
-Dati esportati il 28 dicembre 2026.
-Validità: se oggi è dopo il 28 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

@@ -38,5 +38,5 @@ Fonti di queste regole: regole/fonti.md
 1. Obblighi di chi fornisce un modello per finalità generali — Art. 53 — Si applica dal 2 agosto 2025
 2. Rappresentante nell’UE per chi è stabilito fuori — Art. 54 — Si applica dal 2 agosto 2025
 
-Dati esportati il 28 dicembre 2026.
-Validità: se oggi è dopo il 28 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

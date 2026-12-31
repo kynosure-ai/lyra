@@ -51,5 +51,5 @@ Fonti di queste regole: regole/fonti.md
 10. Divieto: immagini intime o sessuali di persone riconoscibili senza consenso — Art. 5, par. 1, lettera b bis), par. 1 bis e par. 1 ter — Si applica dal 2 dicembre 2026
 11. Divieto: materiale di abuso sessuale su minori — Art. 5, par. 1, lettera b ter), e par. 1 bis — Si applica dal 2 dicembre 2026
 
-Dati esportati il 28 dicembre 2026.
-Validità: se oggi è dopo il 28 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

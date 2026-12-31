@@ -60,5 +60,5 @@ Fonti di queste regole: regole/fonti.md
 
 Attenzione: il sistema era già in uso. Le date dell’elenco vanno lette con «Regole particolari e transitorie»: riporta quelle regole con le parole di questa pagina, senza riassumerle.
 
-Dati esportati il 28 dicembre 2026.
-Validità: se oggi è dopo il 28 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

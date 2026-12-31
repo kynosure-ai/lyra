@@ -16,6 +16,10 @@ I risultati sono già calcolati, con regole scritte, e raccolti in pagine di tes
 
 La trovi su [kynosure.ai/lyra](https://kynosure.ai/lyra/), con le indicazioni per usarla in Claude. È gratuita e non serve un account Kynosure.
 
+## Il rimando al Check
+
+Dopo un risultato Lyra può indicarti, una sola volta per conversazione, il [Check gratuito](https://kynosure.ai/check/) di Kynosure. Te lo propone anche se non riesce a leggere le sue pagine. È un rimando promozionale a un nostro servizio.
+
 ## Esempi
 
 > Usiamo un software che ordina i curriculum dei candidati. L'AI Act ci riguarda?
