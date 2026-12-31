@@ -1,0 +1,70 @@
+RISULTATO
+
+## Risposte che portano qui
+- ruolo: fornitore oppure deployer oppure importatore oppure distributore
+- gpai_modello: no oppure non chiesta
+- vietato: no
+- allegato_i: si
+- allegato_i_terzi: si
+- allegato_i_sezione: a
+- art25: si oppure no
+- gia_sul_mercato: no
+- trasparenza: si
+- art50_fornitore: persone
+
+## Il tuo caso
+Ruolo: Fornitore
+Classe di rischio: Alto rischio: prodotto dell’allegato I, sezione A
+Trasparenza (articolo 50): sì
+Casi dell’articolo 50 a tuo carico: Art. 50, par. 1 e 5
+Sistema già immesso sul mercato o in servizio: no
+
+## Obblighi che si applicano
+Sono nell’elenco in fondo. Il testo completo di ognuno è in articoli/, nella pagina con il numero del suo articolo.
+
+## Sanzioni
+Da leggere e riportare: regole/sanzioni-4.md
+
+## Cosa non si applica
+Da leggere e riportare: regole/non-si-applica-4.md
+
+## Riconosciuto dalla legge
+Da leggere e riportare, con ciò che coprono e i limiti: regole/riconosciuto-1.md
+
+## Regole particolari e transitorie
+Da leggere prima di dire date e sanzioni: regole/particolari-2.md
+
+## Avvisi
+
+- Questo risultato è un’informazione costruita sulle risposte che hai dato: non è un parere legale. Con risposte diverse il risultato cambia.
+- La classificazione in base all’articolo 6 può cambiare: le linee guida della Commissione europea su quell’articolo non sono ancora definitive.
+- Se il sistema rientra anche in una delle aree dell’allegato III, gli obblighi possono cominciare prima. Il Check non valuta il doppio caso.
+
+## Elenco degli obblighi, da riportare per intero (24)
+1. Alfabetizzazione in materia di IA — Art. 4, par. 1 — Si applica dal 2 febbraio 2025
+2. Informare le persone che interagiscono con un sistema di IA — Art. 50, par. 1 e 5 — Si applica dal 2 agosto 2026
+3. Classificazione: alto rischio per i prodotti dell’allegato I — Art. 6, par. 1, 1 bis, 1 ter e 1 quater — Si applica dal 2 agosto 2028
+4. Rispettare i requisiti dei sistemi ad alto rischio — Art. 8 — Si applica dal 2 agosto 2028
+5. Sistema di gestione dei rischi — Art. 9 — Si applica dal 2 agosto 2028
+6. Dati di addestramento, convalida e prova — Art. 10 — Si applica dal 2 agosto 2028
+7. Documentazione tecnica — Art. 11 — Si applica dal 2 agosto 2028
+8. Registrazione automatica degli eventi (log) — Art. 12 — Si applica dal 2 agosto 2028
+9. Trasparenza e istruzioni per l’uso — Art. 13 — Si applica dal 2 agosto 2028
+10. Sorveglianza umana — Art. 14 — Si applica dal 2 agosto 2028
+11. Accuratezza, robustezza e cibersicurezza — Art. 15 — Si applica dal 2 agosto 2028
+12. Gli obblighi del fornitore, in un elenco — Art. 16 — Si applica dal 2 agosto 2028
+13. Sistema di gestione della qualità — Art. 17 — Si applica dal 2 agosto 2028
+14. Conservazione dei documenti — Art. 18 — Si applica dal 2 agosto 2028
+15. Conservazione dei log — Art. 19 — Si applica dal 2 agosto 2028
+16. Misure correttive e dovere di informazione — Art. 20 — Si applica dal 2 agosto 2028
+17. Cooperazione con le autorità competenti — Art. 21 — Si applica dal 2 agosto 2028
+18. Rappresentante autorizzato del fornitore fuori dall’Unione — Art. 22 — Si applica dal 2 agosto 2028
+19. Quando un altro operatore diventa fornitore — Art. 25 — Si applica dal 2 agosto 2028
+20. Valutazione della conformità — Art. 43 — Si applica dal 2 agosto 2028
+21. Dichiarazione di conformità UE — Art. 47 — Si applica dal 2 agosto 2028
+22. Marcatura CE — Art. 48 — Si applica dal 2 agosto 2028
+23. Monitoraggio dopo l’immissione sul mercato — Art. 72 — Si applica dal 2 agosto 2028
+24. Segnalazione degli incidenti gravi — Art. 73 — Si applica dal 2 agosto 2028
+
+Dati esportati il 31 dicembre 2026.
+Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

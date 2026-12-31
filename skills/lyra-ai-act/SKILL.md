@@ -5,7 +5,7 @@ license: CC-BY-4.0
 compatibility: Solo testi, nessun programma. Basta poter leggere i file della skill. Non usa la rete.
 metadata:
   author: Kynosure
-  version: "1.1.2"
+  version: "1.2.0"
   data-dei-dati: "2026-12-31"
 ---
 
@@ -23,6 +23,7 @@ Sono file nella cartella di questa skill. Tutti i percorsi, anche quelli scritti
 - `risultati/…` è l'arrivo. Una pagina che comincia con `RISULTATO` chiude le domande.
 - `articoli/26.md` è ciò che la base contiene sull'articolo 26. Se la pagina di un articolo non c'è, la base non lo copre: leggi `articoli/non-in-base.md`, che elenca anche gli articoli coperti.
 - `regole/fonti.md` ha i link alle leggi, e le fonti di sanzioni e regole particolari.
+- Le altre pagine in `regole/` hanno i testi comuni a molte pagine. Dove un risultato o un articolo ne indica una, aprila: fa parte di quella pagina.
 
 Quattro regole:
 
@@ -49,14 +50,14 @@ Il testo può essere lungo. Presentalo così:
 
 1. **In breve:** ruolo, classe di rischio, le prime date che contano.
 2. **Obblighi:** la pagina ha in fondo l'«Elenco degli obblighi, da riportare per intero», con il loro numero. Riportalo **tutto**, riga per riga, senza raggruppare, saltare o ricontare. Spiega i più vicini con il testo della pagina del loro articolo, e offri il dettaglio degli altri.
-3. **Regole particolari e transitorie, sanzioni, cosa non si applica:** le voci presenti, con le loro condizioni. Per «Riconosciuto dalla legge» leggi la pagina indicata. Se il risultato dice di leggere le regole particolari prima delle date, mettile prima degli obblighi.
+3. **Regole particolari e transitorie, sanzioni, cosa non si applica:** apri le pagine indicate e riporta le voci presenti, con le loro condizioni. Fai lo stesso per «Riconosciuto dalla legge». Se il risultato dice di leggere le regole particolari prima delle date, mettile prima degli obblighi.
 4. **Avvisi** e data dei dati. Confronta la data di oggi con la riga «Validità»: se i dati sono vecchi, dillo all'inizio della risposta, con il link alla versione nuova.
 
 Puoi accorciare le spiegazioni, mai l'elenco degli obblighi. Se accorci, dillo e offri il testo completo. Non togliere mai una condizione o un'eccezione da un obbligo che riporti.
 
 ## Rispondere su un articolo o un tema
 
-Per un articolo leggi la sua pagina, per esempio `articoli/26.md`. Prima di dire una data o una sanzione guarda la sezione «Regole particolari e transitorie» in fondo: per una piccola impresa o per un sistema già in uso possono cambiare. Se la pagina ha più date per lo stesso obbligo, scrivi accanto a ognuna a quale classe o caso vale: mai «dal … o dal …» senza spiegare.
+Per un articolo leggi la sua pagina, per esempio `articoli/26.md`. Prima di dire una data o una sanzione guarda la sezione «Regole particolari e transitorie» in fondo e apri la pagina che indica: per una piccola impresa o per un sistema già in uso possono cambiare. Se la pagina ha più date per lo stesso obbligo, scrivi accanto a ognuna a quale classe o caso vale: mai «dal … o dal …» senza spiegare.
 
 Sanzioni (articolo 99) e regole transitorie (articolo 111) non hanno una voce propria: le trovi insieme agli obblighi a cui si riferiscono. Per una domanda sulle sanzioni leggi la pagina dell'articolo violato.
 

@@ -8,51 +8,32 @@ RISULTATO
 - allegato_i_terzi: si
 - allegato_i_sezione: a
 - art25: si oppure no
-- gia_sul_mercato: no
+- gia_sul_mercato: si
 - trasparenza: si
+- art50_fornitore: entrambi
 
 ## Il tuo caso
 Ruolo: Fornitore
 Classe di rischio: Alto rischio: prodotto dell’allegato I, sezione A
 Trasparenza (articolo 50): sì
-Sistema già immesso sul mercato o in servizio: no
+Casi dell’articolo 50 a tuo carico: Art. 50, par. 1 e 5; Art. 50, par. 2
+Sistema già immesso sul mercato o in servizio: sì
 
 ## Obblighi che si applicano
+Il sistema era già sul mercato o in servizio: prima di leggere le date qui sotto guarda «Regole particolari e transitorie», più in basso.
 Sono nell’elenco in fondo. Il testo completo di ognuno è in articoli/, nella pagina con il numero del suo articolo.
 
 ## Sanzioni
-
-### Sanzione per gli obblighi di operatori e organismi notificati e per gli obblighi di trasparenza
-Chi non rispetta gli obblighi degli articoli 16, 22, 23, 24, 25 e 26, quelli degli organismi notificati (articolo 31, articolo 33, paragrafi 1, 3 e 4, e articolo 34) o quelli degli articoli 50, 73 e 80 rischia una sanzione amministrativa pecuniaria fino a 15 milioni di euro oppure, se è più alto, fino al 3 per cento del fatturato mondiale totale annuo dell’esercizio precedente. La regola vale salvo che il fatto costituisca reato.
-
-La base non indica una sanzione per queste voci: Art. 4, par. 1; Art. 6, par. 1, 1 bis, 1 ter e 1 quater; Art. 8; Art. 9; Art. 10; Art. 11; Art. 12; Art. 13; Art. 14; Art. 15; Art. 17; Art. 18; Art. 19; Art. 20; Art. 21; Art. 43; Art. 47; Art. 48; Art. 72.
-Non significa che non ce ne sia una: può dipendere da un altro articolo o non essere ancora nella base.
-
-Fonti di queste regole: regole/fonti.md
+Da leggere e riportare: regole/sanzioni-4.md
 
 ## Cosa non si applica
-
-- Non si applica l’esenzione dell’articolo 6, paragrafo 3: vale solo per i sistemi dell’allegato III.
-- Non serve una procedura di valutazione della conformità separata: si segue quella della norma di settore del prodotto, che comprende i requisiti del regolamento sull’IA.
-- Non c’è l’obbligo di registrare il sistema nella banca dati dell’UE, previsto per i sistemi dell’allegato III.
+Da leggere e riportare: regole/non-si-applica-4.md
 
 ## Riconosciuto dalla legge
-Che cosa coprono e i loro limiti: regole/riconosciuto-1.md
-- Certificato o dichiarazione di conformità rilasciati nell’ambito di un sistema di certificazione della cibersicurezza previsto dal regolamento (UE) 2019/881, con riferimenti pubblicati nella Gazzetta ufficiale dell’Unione europea
-- Regolamento (UE) 2024/2847 sulla ciberresilienza: il sistema rientra nel suo ambito di applicazione e sono soddisfatte le condizioni del suo articolo 12, paragrafo 1
-- Regole sui dispositivi o sui processi di governance interna previste dal diritto dell’Unione in materia di servizi finanziari, per i fornitori che sono istituti finanziari soggetti a quei requisiti
-- Norme armonizzate, o loro parti, con riferimenti pubblicati nella Gazzetta ufficiale dell’Unione europea. La decisione di esecuzione (UE) 2026/2274 ne pubblica una: EN 18286:2026, sul sistema di gestione della qualità.
+Da leggere e riportare, con ciò che coprono e i limiti: regole/riconosciuto-1.md
 
 ## Regole particolari e transitorie
-
-Se sei fornitore di un sistema di IA che genera contenuti audio, immagine, video o testuali sintetici, compreso un sistema per finalità generali, e il sistema è stato immesso sul mercato prima della data generale di applicazione del regolamento, il termine per adottare le misure necessarie a conformarti all’articolo 50, paragrafo 2 (marcatura degli output) è quello indicato qui, e non la data generale. Per i sistemi immessi sul mercato da quella data in poi l’obbligo vale senza questo termine.
-Termine: 2 dicembre 2026
-
-Se la tua impresa è una microimpresa o una piccola o media impresa, start-up comprese, il massimo di ogni sanzione pecuniaria dell’articolo 99 del regolamento è il più basso tra l’importo in euro e la percentuale sul fatturato previsti per quella violazione, e non il più alto.
-
-Se la tua impresa è una piccola impresa a media capitalizzazione, il massimo della sanzione pecuniaria è il più basso tra l’importo in euro e la percentuale sul fatturato previsti per quella violazione, e non il più alto, ma solo per le violazioni dell’articolo 99, paragrafi 4 e 5, del regolamento: obblighi di operatori e organismi notificati, obblighi di trasparenza, informazioni inesatte, incomplete o fuorvianti alle autorità. Non vale per le pratiche vietate.
-
-Fonti di queste regole: regole/fonti.md
+Da leggere prima di dire date e sanzioni: regole/particolari-4.md
 
 ## Avvisi
 
@@ -86,6 +67,8 @@ Fonti di queste regole: regole/fonti.md
 23. Marcatura CE — Art. 48 — Si applica dal 2 agosto 2028
 24. Monitoraggio dopo l’immissione sul mercato — Art. 72 — Si applica dal 2 agosto 2028
 25. Segnalazione degli incidenti gravi — Art. 73 — Si applica dal 2 agosto 2028
+
+Attenzione: il sistema era già in uso. Le date dell’elenco vanno lette con «Regole particolari e transitorie»: riporta quelle regole con le parole della pagina delle regole, senza riassumerle.
 
 Dati esportati il 31 dicembre 2026.
 Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

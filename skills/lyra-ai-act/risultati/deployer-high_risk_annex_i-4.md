@@ -7,45 +7,32 @@ RISULTATO
 - allegato_i_terzi: si
 - allegato_i_sezione: a
 - art25: no
-- gia_sul_mercato: no
-- trasparenza: no
+- gia_sul_mercato: si
+- trasparenza: si
+- art50_deployer: nessuno
 
 ## Il tuo caso
 Ruolo: Deployer (chi usa il sistema sotto la propria autorità)
 Classe di rischio: Alto rischio: prodotto dell’allegato I, sezione A
-Trasparenza (articolo 50): no
-Sistema già immesso sul mercato o in servizio: no
+Trasparenza (articolo 50): sì
+Casi dell’articolo 50 a tuo carico: nessuno
+Sistema già immesso sul mercato o in servizio: sì
 
 ## Obblighi che si applicano
+Il sistema era già sul mercato o in servizio: prima di leggere le date qui sotto guarda «Regole particolari e transitorie», più in basso.
 Sono nell’elenco in fondo. Il testo completo di ognuno è in articoli/, nella pagina con il numero del suo articolo.
 
 ## Sanzioni
-
-### Sanzione per gli obblighi di operatori e organismi notificati e per gli obblighi di trasparenza
-Chi non rispetta gli obblighi degli articoli 16, 22, 23, 24, 25 e 26, quelli degli organismi notificati (articolo 31, articolo 33, paragrafi 1, 3 e 4, e articolo 34) o quelli degli articoli 50, 73 e 80 rischia una sanzione amministrativa pecuniaria fino a 15 milioni di euro oppure, se è più alto, fino al 3 per cento del fatturato mondiale totale annuo dell’esercizio precedente. La regola vale salvo che il fatto costituisca reato.
-
-La base non indica una sanzione per queste voci: Art. 4, par. 1; Art. 6, par. 1, 1 bis, 1 ter e 1 quater.
-Non significa che non ce ne sia una: può dipendere da un altro articolo o non essere ancora nella base.
-
-Fonti di queste regole: regole/fonti.md
+Da leggere e riportare: regole/sanzioni-10.md
 
 ## Cosa non si applica
-
-- Non si applica l’esenzione dell’articolo 6, paragrafo 3: vale solo per i sistemi dell’allegato III.
-- Non serve una procedura di valutazione della conformità separata: si segue quella della norma di settore del prodotto, che comprende i requisiti del regolamento sull’IA.
-- Non c’è l’obbligo di registrare il sistema nella banca dati dell’UE, previsto per i sistemi dell’allegato III.
+Da leggere e riportare: regole/non-si-applica-4.md
 
 ## Riconosciuto dalla legge
-Che cosa coprono e i loro limiti: regole/riconosciuto-2.md
-- Regole sui dispositivi, sui processi e sui meccanismi di governance interna previste dal diritto in materia di servizi finanziari, per i deployer che sono istituti finanziari soggetti a quei requisiti
+Da leggere e riportare, con ciò che coprono e i limiti: regole/riconosciuto-2.md
 
 ## Regole particolari e transitorie
-
-Se la tua impresa è una microimpresa o una piccola o media impresa, start-up comprese, il massimo di ogni sanzione pecuniaria dell’articolo 99 del regolamento è il più basso tra l’importo in euro e la percentuale sul fatturato previsti per quella violazione, e non il più alto.
-
-Se la tua impresa è una piccola impresa a media capitalizzazione, il massimo della sanzione pecuniaria è il più basso tra l’importo in euro e la percentuale sul fatturato previsti per quella violazione, e non il più alto, ma solo per le violazioni dell’articolo 99, paragrafi 4 e 5, del regolamento: obblighi di operatori e organismi notificati, obblighi di trasparenza, informazioni inesatte, incomplete o fuorvianti alle autorità. Non vale per le pratiche vietate.
-
-Fonti di queste regole: regole/fonti.md
+Da leggere prima di dire date e sanzioni: regole/particolari-3.md
 
 ## Avvisi
 
@@ -65,6 +52,8 @@ Fonti di queste regole: regole/fonti.md
 9. Informare lavoratori e rappresentanti prima dell’uso sul luogo di lavoro — Art. 26, par. 7 — Si applica dal 2 agosto 2028
 10. Usare le informazioni del fornitore per la valutazione d’impatto sulla protezione dei dati — Art. 26, par. 9 — Si applica dal 2 agosto 2028
 11. Cooperare con le autorità competenti — Art. 26, par. 12 — Si applica dal 2 agosto 2028
+
+Attenzione: il sistema era già in uso. Le date dell’elenco vanno lette con «Regole particolari e transitorie»: riporta quelle regole con le parole della pagina delle regole, senza riassumerle.
 
 Dati esportati il 31 dicembre 2026.
 Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

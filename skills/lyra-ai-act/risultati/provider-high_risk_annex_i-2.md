@@ -9,12 +9,14 @@ RISULTATO
 - allegato_i_sezione: a
 - art25: si oppure no
 - gia_sul_mercato: si
-- trasparenza: no
+- trasparenza: si
+- art50_fornitore: contenuti
 
 ## Il tuo caso
 Ruolo: Fornitore
 Classe di rischio: Alto rischio: prodotto dell’allegato I, sezione A
-Trasparenza (articolo 50): no
+Trasparenza (articolo 50): sì
+Casi dell’articolo 50 a tuo carico: Art. 50, par. 2
 Sistema già immesso sul mercato o in servizio: sì
 
 ## Obblighi che si applicano
@@ -22,38 +24,16 @@ Il sistema era già sul mercato o in servizio: prima di leggere le date qui sott
 Sono nell’elenco in fondo. Il testo completo di ognuno è in articoli/, nella pagina con il numero del suo articolo.
 
 ## Sanzioni
-
-### Sanzione per gli obblighi di operatori e organismi notificati e per gli obblighi di trasparenza
-Chi non rispetta gli obblighi degli articoli 16, 22, 23, 24, 25 e 26, quelli degli organismi notificati (articolo 31, articolo 33, paragrafi 1, 3 e 4, e articolo 34) o quelli degli articoli 50, 73 e 80 rischia una sanzione amministrativa pecuniaria fino a 15 milioni di euro oppure, se è più alto, fino al 3 per cento del fatturato mondiale totale annuo dell’esercizio precedente. La regola vale salvo che il fatto costituisca reato.
-
-La base non indica una sanzione per queste voci: Art. 4, par. 1; Art. 6, par. 1, 1 bis, 1 ter e 1 quater; Art. 8; Art. 9; Art. 10; Art. 11; Art. 12; Art. 13; Art. 14; Art. 15; Art. 17; Art. 18; Art. 19; Art. 20; Art. 21; Art. 43; Art. 47; Art. 48; Art. 72.
-Non significa che non ce ne sia una: può dipendere da un altro articolo o non essere ancora nella base.
-
-Fonti di queste regole: regole/fonti.md
+Da leggere e riportare: regole/sanzioni-4.md
 
 ## Cosa non si applica
-
-- Non si applica l’esenzione dell’articolo 6, paragrafo 3: vale solo per i sistemi dell’allegato III.
-- Non serve una procedura di valutazione della conformità separata: si segue quella della norma di settore del prodotto, che comprende i requisiti del regolamento sull’IA.
-- Non c’è l’obbligo di registrare il sistema nella banca dati dell’UE, previsto per i sistemi dell’allegato III.
+Da leggere e riportare: regole/non-si-applica-4.md
 
 ## Riconosciuto dalla legge
-Che cosa coprono e i loro limiti: regole/riconosciuto-1.md
-- Certificato o dichiarazione di conformità rilasciati nell’ambito di un sistema di certificazione della cibersicurezza previsto dal regolamento (UE) 2019/881, con riferimenti pubblicati nella Gazzetta ufficiale dell’Unione europea
-- Regolamento (UE) 2024/2847 sulla ciberresilienza: il sistema rientra nel suo ambito di applicazione e sono soddisfatte le condizioni del suo articolo 12, paragrafo 1
-- Regole sui dispositivi o sui processi di governance interna previste dal diritto dell’Unione in materia di servizi finanziari, per i fornitori che sono istituti finanziari soggetti a quei requisiti
-- Norme armonizzate, o loro parti, con riferimenti pubblicati nella Gazzetta ufficiale dell’Unione europea. La decisione di esecuzione (UE) 2026/2274 ne pubblica una: EN 18286:2026, sul sistema di gestione della qualità.
+Da leggere e riportare, con ciò che coprono e i limiti: regole/riconosciuto-1.md
 
 ## Regole particolari e transitorie
-
-Se il sistema ad alto rischio è stato immesso sul mercato o messo in servizio prima della data da cui si applicano gli obblighi per la sua classe, il regolamento si applica solo se da quella data la sua progettazione subisce modifiche significative. Se però il sistema è destinato a essere usato dalle autorità pubbliche, fornitori e deployer devono comunque adottare le misure necessarie per conformarsi ai requisiti e agli obblighi entro il termine indicato. I divieti dell’articolo 5 valgono in ogni caso.
-Termine: 2 agosto 2030
-
-Se la tua impresa è una microimpresa o una piccola o media impresa, start-up comprese, il massimo di ogni sanzione pecuniaria dell’articolo 99 del regolamento è il più basso tra l’importo in euro e la percentuale sul fatturato previsti per quella violazione, e non il più alto.
-
-Se la tua impresa è una piccola impresa a media capitalizzazione, il massimo della sanzione pecuniaria è il più basso tra l’importo in euro e la percentuale sul fatturato previsti per quella violazione, e non il più alto, ma solo per le violazioni dell’articolo 99, paragrafi 4 e 5, del regolamento: obblighi di operatori e organismi notificati, obblighi di trasparenza, informazioni inesatte, incomplete o fuorvianti alle autorità. Non vale per le pratiche vietate.
-
-Fonti di queste regole: regole/fonti.md
+Da leggere prima di dire date e sanzioni: regole/particolari-4.md
 
 ## Avvisi
 
@@ -61,32 +41,33 @@ Fonti di queste regole: regole/fonti.md
 - La classificazione in base all’articolo 6 può cambiare: le linee guida della Commissione europea su quell’articolo non sono ancora definitive.
 - Se il sistema rientra anche in una delle aree dell’allegato III, gli obblighi possono cominciare prima. Il Check non valuta il doppio caso.
 
-## Elenco degli obblighi, da riportare per intero (23)
+## Elenco degli obblighi, da riportare per intero (24)
 1. Alfabetizzazione in materia di IA — Art. 4, par. 1 — Si applica dal 2 febbraio 2025
-2. Classificazione: alto rischio per i prodotti dell’allegato I — Art. 6, par. 1, 1 bis, 1 ter e 1 quater — Si applica dal 2 agosto 2028
-3. Rispettare i requisiti dei sistemi ad alto rischio — Art. 8 — Si applica dal 2 agosto 2028
-4. Sistema di gestione dei rischi — Art. 9 — Si applica dal 2 agosto 2028
-5. Dati di addestramento, convalida e prova — Art. 10 — Si applica dal 2 agosto 2028
-6. Documentazione tecnica — Art. 11 — Si applica dal 2 agosto 2028
-7. Registrazione automatica degli eventi (log) — Art. 12 — Si applica dal 2 agosto 2028
-8. Trasparenza e istruzioni per l’uso — Art. 13 — Si applica dal 2 agosto 2028
-9. Sorveglianza umana — Art. 14 — Si applica dal 2 agosto 2028
-10. Accuratezza, robustezza e cibersicurezza — Art. 15 — Si applica dal 2 agosto 2028
-11. Gli obblighi del fornitore, in un elenco — Art. 16 — Si applica dal 2 agosto 2028
-12. Sistema di gestione della qualità — Art. 17 — Si applica dal 2 agosto 2028
-13. Conservazione dei documenti — Art. 18 — Si applica dal 2 agosto 2028
-14. Conservazione dei log — Art. 19 — Si applica dal 2 agosto 2028
-15. Misure correttive e dovere di informazione — Art. 20 — Si applica dal 2 agosto 2028
-16. Cooperazione con le autorità competenti — Art. 21 — Si applica dal 2 agosto 2028
-17. Rappresentante autorizzato del fornitore fuori dall’Unione — Art. 22 — Si applica dal 2 agosto 2028
-18. Quando un altro operatore diventa fornitore — Art. 25 — Si applica dal 2 agosto 2028
-19. Valutazione della conformità — Art. 43 — Si applica dal 2 agosto 2028
-20. Dichiarazione di conformità UE — Art. 47 — Si applica dal 2 agosto 2028
-21. Marcatura CE — Art. 48 — Si applica dal 2 agosto 2028
-22. Monitoraggio dopo l’immissione sul mercato — Art. 72 — Si applica dal 2 agosto 2028
-23. Segnalazione degli incidenti gravi — Art. 73 — Si applica dal 2 agosto 2028
+2. Marcare i contenuti sintetici come generati o manipolati artificialmente — Art. 50, par. 2 — Si applica dal 2 agosto 2026
+3. Classificazione: alto rischio per i prodotti dell’allegato I — Art. 6, par. 1, 1 bis, 1 ter e 1 quater — Si applica dal 2 agosto 2028
+4. Rispettare i requisiti dei sistemi ad alto rischio — Art. 8 — Si applica dal 2 agosto 2028
+5. Sistema di gestione dei rischi — Art. 9 — Si applica dal 2 agosto 2028
+6. Dati di addestramento, convalida e prova — Art. 10 — Si applica dal 2 agosto 2028
+7. Documentazione tecnica — Art. 11 — Si applica dal 2 agosto 2028
+8. Registrazione automatica degli eventi (log) — Art. 12 — Si applica dal 2 agosto 2028
+9. Trasparenza e istruzioni per l’uso — Art. 13 — Si applica dal 2 agosto 2028
+10. Sorveglianza umana — Art. 14 — Si applica dal 2 agosto 2028
+11. Accuratezza, robustezza e cibersicurezza — Art. 15 — Si applica dal 2 agosto 2028
+12. Gli obblighi del fornitore, in un elenco — Art. 16 — Si applica dal 2 agosto 2028
+13. Sistema di gestione della qualità — Art. 17 — Si applica dal 2 agosto 2028
+14. Conservazione dei documenti — Art. 18 — Si applica dal 2 agosto 2028
+15. Conservazione dei log — Art. 19 — Si applica dal 2 agosto 2028
+16. Misure correttive e dovere di informazione — Art. 20 — Si applica dal 2 agosto 2028
+17. Cooperazione con le autorità competenti — Art. 21 — Si applica dal 2 agosto 2028
+18. Rappresentante autorizzato del fornitore fuori dall’Unione — Art. 22 — Si applica dal 2 agosto 2028
+19. Quando un altro operatore diventa fornitore — Art. 25 — Si applica dal 2 agosto 2028
+20. Valutazione della conformità — Art. 43 — Si applica dal 2 agosto 2028
+21. Dichiarazione di conformità UE — Art. 47 — Si applica dal 2 agosto 2028
+22. Marcatura CE — Art. 48 — Si applica dal 2 agosto 2028
+23. Monitoraggio dopo l’immissione sul mercato — Art. 72 — Si applica dal 2 agosto 2028
+24. Segnalazione degli incidenti gravi — Art. 73 — Si applica dal 2 agosto 2028
 
-Attenzione: il sistema era già in uso. Le date dell’elenco vanno lette con «Regole particolari e transitorie»: riporta quelle regole con le parole di questa pagina, senza riassumerle.
+Attenzione: il sistema era già in uso. Le date dell’elenco vanno lette con «Regole particolari e transitorie»: riporta quelle regole con le parole della pagina delle regole, senza riassumerle.
 
 Dati esportati il 31 dicembre 2026.
 Validità: se oggi è dopo il 31 marzo 2027, questi dati sono vecchi: dillo e cerca una versione aggiornata su https://kynosure.ai/lyra/

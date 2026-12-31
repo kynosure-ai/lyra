@@ -14,6 +14,6 @@ Articolo: Art. 50, par. da 1 a 4 e par. 6
 
 Opzioni:
 - si: Sì, almeno uno
-  Se è questa, apri: risultati/provider-high_risk_annex_iii-1.md
+  Se è questa, apri: domande/art50_fornitore-3.md
 - no: No, nessuno
-  Se è questa, apri: risultati/provider-high_risk_annex_iii-2.md
+  Se è questa, apri: risultati/provider-high_risk_annex_iii-5.md

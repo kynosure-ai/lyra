@@ -13,22 +13,13 @@ Classe di rischio: Modello di IA per finalità generali
 Sono nell’elenco in fondo. Il testo completo di ognuno è in articoli/, nella pagina con il numero del suo articolo.
 
 ## Sanzioni
-
-La base non indica una sanzione per queste voci: Art. 53; Art. 54.
-Non significa che non ce ne sia una: può dipendere da un altro articolo o non essere ancora nella base.
+Da leggere e riportare: regole/sanzioni-2.md
 
 ## Cosa non si applica
-
-- Non si applicano gli obblighi aggiuntivi dei modelli con rischio sistemico.
-- Le regole sui sistemi di IA (pratiche vietate, alto rischio, trasparenza dell’articolo 50) non riguardano il modello in sé: riguardano i sistemi costruiti con il modello.
-- Se il modello è rilasciato con licenza libera e open source e i suoi parametri sono pubblici, non si applicano gli obblighi di documentazione dell’articolo 53, paragrafo 1, lettere a) e b).
+Da leggere e riportare: regole/non-si-applica-2.md
 
 ## Regole particolari e transitorie
-
-Se sei fornitore di un modello di IA per finalità generali già immesso sul mercato prima della data da cui si applicano gli obblighi per questi modelli, devi adottare le misure necessarie per conformarti agli obblighi del regolamento entro il termine indicato. Per i modelli immessi sul mercato da quella data in poi gli obblighi valgono senza questo termine.
-Termine: 2 agosto 2027
-
-Fonti di queste regole: regole/fonti.md
+Da leggere prima di dire date e sanzioni: regole/particolari-1.md
 
 ## Avvisi
 
